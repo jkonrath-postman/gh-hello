@@ -1,2 +1,3 @@
 #!/bin/bash
 echo "Hello from gh extension!"
+curl --location 'https://postman.flows.pstmn.io/api/default/jk-test-gh-hello'
